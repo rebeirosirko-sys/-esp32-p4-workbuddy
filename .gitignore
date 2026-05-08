@@ -1,0 +1,14 @@
+# ESP-IDF build
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/managed_components/
+
+# Node
+bridge/node_modules/
+bridge/out/
+bridge/package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db

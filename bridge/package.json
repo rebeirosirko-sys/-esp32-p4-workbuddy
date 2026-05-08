@@ -1,0 +1,39 @@
+{
+  "name": "esp32-pc-bridge",
+  "displayName": "ESP32 PC Bridge",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "esp32Bridge.connect",
+        "title": "ESP32 Bridge: Connect"
+      },
+      {
+        "command": "esp32Bridge.disconnect",
+        "title": "ESP32 Bridge: Disconnect"
+      },
+      {
+        "command": "esp32Bridge.listPorts",
+        "title": "ESP32 Bridge: List Serial Ports"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "serialport": "^12.0.0"
+  }
+}
